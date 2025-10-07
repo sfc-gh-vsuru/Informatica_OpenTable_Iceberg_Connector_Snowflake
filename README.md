@@ -1,0 +1,2 @@
+# Informatica_OpenTable_Iceberg_Connector_Snowflake
+Informatica IDMC Opentable Connector for Snowflake Managed Iceberg
